@@ -134,7 +134,7 @@ Sono stati creati 5 oggetti
 */
 
 
-//🏆 Code Question 6
+//🏆 Code Question 6-
 /* 
 const chef = {
 	name: "Chef Hyur",
